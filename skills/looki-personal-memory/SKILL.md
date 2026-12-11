@@ -1,6 +1,6 @@
 ---
 name: looki-personal-memory
-description: Retrieve the user's personal memories saved by Looki, including realtime events, moments of daily activities, daily and weekly life summaries, chat history and summaries, health reports, AI-generated journals such as illustrated diaries, comics, and vlogs, and a memory overview, through MCP (if available) or the Looki CLI.
+description: Retrieve personal memories saved by Looki, including realtime events, moments, daily and weekly life summaries, health reports, AI-generated journals (illustrated diaries, comics, vlogs), Looki chat history and summaries, and a memory overview. Use when the user asks about their past or ongoing real-life activities, recent events, daily or weekly recaps, health patterns, personal background or preferences, or saved Looki journals and Looki conversations.
 ---
 
 # Looki Personal Memory
